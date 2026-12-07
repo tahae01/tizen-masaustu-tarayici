@@ -1,0 +1,9 @@
+{
+  "name": "tizen-masaustu-tarayici",
+  "version": "1.0.0",
+  "description": "Masaustu Chrome User-Agent Modulu",
+  "main": "index.js",
+  "appName": "Masaüstü Tarayıcı",
+  "websiteURL": "https://www.google.com",
+  "packageType": "mods"
+}
